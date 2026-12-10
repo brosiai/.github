@@ -10,14 +10,15 @@
 
 ## What is BroSIAI?
 
-**[BroSIAI](https://brosiai.com)** is an AI agent harness built to survive every vendor and every model.
+**[BroSIAI](https://brosiai.com)** is an AI agent harness built to survive every vendor and every model — **Company Brain ready** for **multiplayer accelerated AI delivery**.
 
 It keeps one memory, one set of rules, one task list, parallel work lanes with cross-vendor AI code review, and reusable skills — so switching the model or vendor underneath (Claude, Codex, Cursor, Gemini, or a model running on your own machine) loses nothing.
 
-Agents and machines you pair — laptop, VPS, or server — talk to each other over A2A in one universe, and the setup grows as your work grows.
+Agents and machines you pair — laptop, VPS, or server — talk to each other over A2A in one universe, scaling from solo work to Company Brain multiplayer delivery across teams and projects.
 
 ## What BroSIAI does
 
+- **Company Brain ready:** multiplayer accelerated AI delivery with shared organizational memory, layered rules, parallel delivery lanes, and cross-project visibility.
 - **Model-agnostic harness:** run agents across Claude, Codex, Cursor, Gemini, or local GPU models without rebuilding memory, rules, or workflows.
 - **Parallel work lanes:** split requests into isolated branches and pull requests, reviewed by another model family, merging only when your merge rules pass.
 - **Self-improving rules:** mistakes turn into plain-Markdown lessons and automated checks loaded into every turn.
